@@ -21,7 +21,7 @@ Online-Bookstore-SQL-Project/
 ├── books.csv          # Book details dataset
 ├── customers.csv      # Customer information dataset
 ├── orders.csv         # Order transactions dataset
-├── bookstore.sql      # SQL script containing database creation and queries
+├── Code for onlinebookstore.sql      # SQL script containing database creation and queries
 └── README.md
 ```
 
